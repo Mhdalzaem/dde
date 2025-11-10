@@ -1,0 +1,22 @@
+name: CI Pipeline
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Run build step
+        run: echo "Building the app..."
+
+      - name: Run tests
+        run: echo "Running tests..."
+
+      - name: Deploy simulation
+        run: echo "Deploying to production..."
